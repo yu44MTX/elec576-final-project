@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Variant (NFE 5) & FID & Train (h) \\
+\midrule
+Euler, no correction & 50.17 & -- \\
+Global block only, $n=50$ & 12.60 & 1.5 \\
+Local block only, $n=50$ & 18.15 & 1.8 \\
+Both blocks, $n=50$, seed 0 & 8.25 & 2.3 \\
+Both blocks, $n=50$, seed 1 & 8.03 & 2.3 \\
+Both blocks, $n=10$ & 7.34 & 1.4 \\
+Both blocks, $n=1$, seed 0 & 6.83 & 0.7 \\
+Both blocks, $n=1$, seed 1 & 6.75 & 0.7 \\
+Both, $n=50$, Euler teacher & 8.50 & 2.3 \\
+Teacher, 50 NFE & 2.13 & -- \\
+\bottomrule
+\end{tabular}

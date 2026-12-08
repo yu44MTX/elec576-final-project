@@ -1,0 +1,21 @@
+# Large or generated files
+outputs/
+logs/*
+!logs/.gitkeep
+data/
+*.pt
+*.pth
+*.ckpt
+*.npz
+!results/analysis/*.npz
+*.pkl
+*.tar
+slurm-*.out
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

@@ -1,0 +1,10 @@
+{
+ "method": "dpmpp2m",
+ "dataset": "cifar10",
+ "nfe": 6,
+ "batch": 256,
+ "runs": 10,
+ "seconds_per_batch_median": 1.1866718919482082,
+ "ms_per_image_median": 4.635437077922688,
+ "gpu": "NVIDIA A100-SXM4-40GB"
+}

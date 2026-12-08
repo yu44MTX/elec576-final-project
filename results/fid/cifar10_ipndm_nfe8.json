@@ -1,0 +1,16 @@
+{
+ "method": "ipndm",
+ "dataset": "cifar10",
+ "nfe": 8,
+ "fid": 3.7647116589353606,
+ "total": 50000,
+ "seeds": [
+  50000,
+  100000
+ ],
+ "batch": 500,
+ "rng_seed": 0,
+ "pca_fallbacks": 0,
+ "seconds": 322.3,
+ "gpu": "NVIDIA A100-SXM4-40GB"
+}

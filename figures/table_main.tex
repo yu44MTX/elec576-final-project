@@ -1,0 +1,24 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Method & NFE 5 & 6 & 8 & 10 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Training-free, run by us}} \\
+Euler (DDIM) & 50.17 & 35.85 & 22.49 & 15.87 \\
+iPNDM & 13.74 & 7.29 & 3.76 & \textbf{2.82} \\
+DPM-Solver++(2M) & 22.25 & 13.36 & 6.89 & 4.51 \\
+Teacher (iPNDM, $10\times$NFE) & 2.13 & -- & -- & 2.04 \\
+\multicolumn{5}{@{}l}{\emph{Euler + ours, run by us}} \\
+$n=50$ micro-steps & 8.25 & 4.53 & 3.00 & -- \\
+$n=1$ (one correction per step) & \textbf{6.83} & \textbf{4.28} & \textbf{2.94} & -- \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Published, learned or searched, DDIM base}} \\
+DDIM + PAS~\cite{wang2025pas} & 17.13 & 12.11 & 7.07 & 4.37 \\
+DDIM + GITS~\cite{chen2024gits} & 28.05 & 21.04 & 13.30 & 10.37 \\
+DDIM + AMED$^\dagger$~\cite{zhou2024amed} & 24.44 & 25.15 & 17.03 & 11.33 \\
+\multicolumn{5}{@{}l}{\emph{Published, stronger base solver}} \\
+iPNDM + PAS~\cite{wang2025pas} & 13.61 & 7.47 & 3.87 & 2.84 \\
+iPNDM + GITS~\cite{chen2024gits} & 8.38 & 4.88 & 3.24 & 2.49 \\
+iPNDM + AMED$^\dagger$~\cite{zhou2024amed} & 6.61 & 6.67 & 3.34 & 2.48 \\
+DPM-Solver-v3$^\ddagger$~\cite{zheng2023dpmv3} & 12.21 & 8.56 & 3.50 & 2.51 \\
+\bottomrule
+\end{tabular}

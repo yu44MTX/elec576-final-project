@@ -1,0 +1,10 @@
+{
+ "method": "euler",
+ "dataset": "cifar10",
+ "nfe": 5,
+ "batch": 256,
+ "runs": 10,
+ "seconds_per_batch_median": 0.9781084380229004,
+ "ms_per_image_median": 3.8207360860269546,
+ "gpu": "NVIDIA A100-SXM4-40GB"
+}

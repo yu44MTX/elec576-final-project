@@ -1,0 +1,25 @@
+{
+ "method": "corrector",
+ "dataset": "cifar10",
+ "nfe": 8,
+ "batch": 256,
+ "runs": 10,
+ "seconds_per_batch_median": 2.7062787290196866,
+ "ms_per_image_median": 10.57140128523315,
+ "gpu": "NVIDIA A100-SXM4-40GB",
+ "ckpt": "outputs/runs/cifar10_nfe8_both_n50_s0/best.pt",
+ "model_cfg": {
+  "nfe": 8,
+  "ch": 3,
+  "mode": "both",
+  "n_sub": 50,
+  "k": 4,
+  "hidden": 128,
+  "mid": 32
+ },
+ "teacher": "ipndm",
+ "teacher_seeds": [
+  0,
+  5000
+ ]
+}
