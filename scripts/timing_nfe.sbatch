@@ -17,7 +17,7 @@ echo "host=$(hostname) start=$(date -Is) commit=$(git rev-parse --short HEAD)"; 
 T="python -u src/evaluate.py timing --dataset cifar10 --batch 256 --warmup 3 --runs 10"
 fail=0
 for nfe in 6 8 10; do for m in euler ipndm dpmpp2m; do $T --method $m --nfe $nfe --out results/timing/cifar10_${m}_nfe$nfe.json || fail=1; done; done
-for r in cifar10_nfe6_both_n1_s0 cifar10_nfe8_both_n1_s0 cifar10_nfe6_both_n50_s0 cifar10_nfe8_both_n50_s0; do
+for r in cifar10_nfe6_both_n50_s0 cifar10_nfe8_both_n50_s0; do
   if [ -f outputs/runs/$r/summary.json ]; then $T --method corrector --ckpt outputs/runs/$r/best.pt --out results/timing/$r.json || fail=1
   else echo "skip $r: not trained"; fail=1; fi
 done

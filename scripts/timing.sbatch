@@ -17,7 +17,7 @@ echo "host=$(hostname) start=$(date -Is) commit=$(git rev-parse --short HEAD)"; 
 T="python -u src/evaluate.py timing --dataset cifar10 --batch 256 --warmup 3 --runs 10"
 fail=0
 for m in euler ipndm dpmpp2m; do $T --method $m --nfe 5 --out results/timing/cifar10_${m}_nfe5.json || fail=1; done
-for r in cifar10_nfe5_both_n1_s0 cifar10_nfe5_both_n10_s0 cifar10_nfe5_both_n50_s0; do
+for r in cifar10_nfe5_both_n50_s0; do
   $T --method corrector --ckpt outputs/runs/$r/best.pt --out results/timing/$r.json || fail=1
 done
 $T --method teacher_ipndm --nfe 5 --out results/timing/cifar10_teacher_ipndm_nfe5.json || fail=1

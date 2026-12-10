@@ -73,7 +73,7 @@ python src/analyze_error.py --dataset cifar10 --nfe 5 --out results/analysis/err
 cd figures && python gen_fig_fid_nfe.py && python gen_fig_error.py && python gen_fig_samples.py && python gen_tables.py
 ```
 
-The Slurm jobs in `scripts/` (`cifar_main`, `cifar_sweep`, `imagenet_baselines`, `cifar_nsub1`,
+The Slurm jobs in `scripts/` (`cifar_main`, `cifar_sweep`, `imagenet_baselines`,
 `analysis`, `timing`, `timing_nfe`) list every run behind the results; two chains in them, the NFE 10
 corrector in `cifar_sweep` and the ImageNet-64 corrector in `imagenet_baselines`, have no reported
 result. The jobs were written for NERSC Perlmutter; activate the Python environment before `sbatch`.
