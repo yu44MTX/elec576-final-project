@@ -21,8 +21,7 @@ def main(ds='cifar10'):
         ('Euler (DDIM)', C['euler'], 'o', lambda n: fid(f'{ds}_euler_nfe{n}')),
         ('iPNDM', C['ipndm'], 's', lambda n: fid(f'{ds}_ipndm_nfe{n}')),
         ('DPM-Solver++(2M)', C['dpmpp2m'], '^', lambda n: best_dpmpp(ds, n)),
-        ('Euler + ours, n = 1', C['ours'], 'D', lambda n: fid(f'{ds}_nfe{n}_both_n1_s0')),
-        ('Euler + ours, n = 50', '#F4A582', 'd', lambda n: fid(f'{ds}_nfe{n}_both_n50_s0')),
+        ('Euler + ours, n = 50', C['ours'], 'D', lambda n: fid(f'{ds}_nfe{n}_both_n50_s0')),
     ]
     for label, color, m, f in measured:
         pts = series(f)

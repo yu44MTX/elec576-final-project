@@ -6,7 +6,7 @@ import matplotlib.image as mpimg
 from paper_plot_style import C, RES, fid, plt, save
 
 PANELS = [('cifar10_euler_nfe5', 'Euler, 5 NFE'), ('cifar10_ipndm_nfe5', 'iPNDM, 5 NFE'),
-          ('cifar10_nfe5_both_n1_s0', 'Euler + ours, 5 NFE'), ('cifar10_teacher_ipndm_nfe5', 'Teacher, 50 NFE')]
+          ('cifar10_nfe5_both_n50_s0', 'Euler + ours, 5 NFE'), ('cifar10_teacher_ipndm_nfe5', 'Teacher, 50 NFE')]
 
 
 def crop(path, rows=4, cols=4, size=32, pad=1):
